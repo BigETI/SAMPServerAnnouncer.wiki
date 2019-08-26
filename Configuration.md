@@ -93,7 +93,7 @@ announce.json
     "description": "An awesome server! Come and play with us.",
     "banner": "https://i.imgur.com/Juaezhv.jpg",
     "active": true
-  }
+  },
   "errorLogPath": "announce-error.log",
   "ipv4ServiceURIs": [
     "https://ipv4.icanhazip.com/"
@@ -134,40 +134,42 @@ or for samp-servers-api
 ## `api` : *string*
 Specifies what API to use.
 - "legacy" : *string*
-    - Legacy endpoint, used officially by SA:MP
+    - Legacy endpoint, used officially by SA:MP.
 - "samp-servers-api"
-    - samp-servers-api endpoint, supports showing custom data about your server
+    - samp-servers-api endpoint, supports showing custom data about your server.
 
 ## `host` : *string* (optional)
-Specifies the host of the endpoint
+Specifies the host of the endpoint.
 
 ## `method` : *string* (optional)
-Specifies the HTTP method used for the request
+Specifies the HTTP method used for the request.
 
 ## `port` : *integer (unsigned 16-bits)* (optional)
-Specifies a custom server port to announce
+Specifies a custom server port to announce.
 
-## referer : *string* (optional)
-Specifies the referer in the HTTP header
-SA:MP uses `http://Bonus` for some reason
+## `referer` : *string* (optional)
+Specifies the referer in the HTTP header.
+SA:MP uses `http://Bonus` for some reason.
 
 ## `useCustomServerInfo` : *boolean* (optional)
 Specifies if custom data should be sent to that endpoint.
 
-This only works with the samp-servers-api API
+This only works with the samp-servers-api API.
 
 ## `useHTTPS` : *boolean* (optional)
-Specifies if the connection to the endpoint should use HTTPS instead of HTTP
+Specifies if the connection to the endpoint should use HTTPS instead of HTTP.
 
 ## `userAgent` : *string* (optional)
-Specifies the user agent in the HTTP header
+Specifies the user agent in the HTTP header.
+
+For more information check [server versions](Server%20versions) at https://github.com/BigETI/SAMPServerAnnouncer/wiki/Server%20versions
 
 ## `version` : *string* (optional)
 Specifies the server version sent to the endpoint.
 
 The legacy API requires this field to be set.
 
-Valid [server versions](Versions) are listed at https://github.com/BigETI/SAMPServerAnnouncer/wiki/Server%20versions
+For more information check [server versions](Server%20versions) at https://github.com/BigETI/SAMPServerAnnouncer/wiki/Server%20versions
 
 # `customServerInfo` : *object* (optional)
 This field specifies what custom data to send to the endpoints.
