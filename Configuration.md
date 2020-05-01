@@ -24,6 +24,10 @@ announce.json
     {
       "api": "samp-servers-api",
       "useHTTPS": true
+    },
+    {
+      "api": "sacnr-monitor-api",
+      "useHTTPS": true
     }
   ],
   "errorLogPath": "announce-error.log",
@@ -49,17 +53,6 @@ announce.json
       "version": "0.3.7"
     },
     {
-      "api": "legacy",
-      "host": "server.sa-mp.com",
-      "method": "GET",
-      "port": 7777,
-      "referer": "http://Bonus",
-      "useCustomServerInfo": false,
-      "useHTTPS": false,
-      "userAgent": "SAMP/0.30",
-      "version": "0.3.DL"
-    },
-    {
       "api": "samp-servers-api",
       "host": "api.samp-servers.net",
       "method": "POST",
@@ -67,7 +60,18 @@ announce.json
       "referer": "",
       "useCustomServerInfo": true,
       "useHTTPS": true,
-      "userAgent": "SAMPServerAnnouncer/1.0",
+      "userAgent": "SAMPServerAnnouncer/1.1",
+      "version": ""
+    },
+    {
+      "api": "sacnr-monitor-api",
+      "host": "monitor.sacnr.com",
+      "method": "POST",
+      "port": 7777,
+      "referer": "",
+      "useCustomServerInfo": false,
+      "useHTTPS": true,
+      "userAgent": "SAMPServerAnnouncer/1.1",
       "version": ""
     }
   ],
@@ -115,14 +119,14 @@ Announcers are endpoints, where your server will be listed from. An announcer co
   "useCustomServerInfo": false,
   "useHTTPS": false,
   "userAgent": "SAMP/0.30",
-  "version": "0.3.DL"
+  "version": "0.3.7"
 }
 ```
 which in short is
 ```JSON
 {
   "api": "legacy",
-  "version": "0.3.DL"
+  "version": "0.3.7"
 }
 ```
 or for samp-servers-api
@@ -131,12 +135,20 @@ or for samp-servers-api
   "api": "samp-servers-api"
 }
 ```
+or for SACNR Monitor API
+```JSON
+{
+  "api": "sacnr-monitor-api"
+}
+```
 ## `api` : *string*
 Specifies what API to use.
 - "legacy" : *string*
     - Legacy endpoint, used officially by SA:MP.
 - "samp-servers-api"
     - samp-servers-api endpoint, supports showing custom data about your server.
+- "sacnr-monitor-api"
+    - SACNR Monitor API endpoint, used by SACNR Monitor itself.
 
 ## `host` : *string* (optional)
 Specifies the host of the endpoint.
