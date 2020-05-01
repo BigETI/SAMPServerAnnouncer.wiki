@@ -18,10 +18,6 @@ announce.json
       "version": "0.3.7"
     },
     {
-      "api": "legacy",
-      "version": "0.3.DL"
-    },
-    {
       "api": "samp-servers-api",
       "useHTTPS": true
     },
